@@ -1,9 +1,4 @@
 ﻿SKU,Product,Old price,New price,Change %,Action,Special price: was,Special price ends,Note
-MY003607,Compatible Epson T9441 Black Ink Cartridge (C13T944140),21.95,25.95,18.2,CHANGE,,,
-MY003153,Compatible Epson T9443 Magenta Ink Cartridge (C13T944340),21.95,25.95,18.2,CHANGE,,,
-MY001485,Compatible Xerox 006R0182 CMYK 4 Colour Toner Cartridge Multipack (006R01824/ 006R01825/ 006R01826/ 006R01827),241.00,268.00,11.2,CHANGE,,,will be put back on sale
-MY001104,Compatible HP 301XL High Capacity Colour Ink Cartridge (CH564EE),22.95,23.95,4.4,CHANGE,,,
-MY001684,Compatible Epson T944 CMYK 4 Colour Ink Cartridge Multipack (T9441/ T9442/ T9443/ T9444),82.79,85.09,2.8,CHANGE,,,
 MY000302,Compatible Canon 712 Extra High Capacity Black Toner Cartridge (1870B002AAXXL),16.95,,,SKIP,,,supplier is out of stock
 MY000304,Compatible Canon 713 Extra High Capacity Black Toner Cartridge (1871B002AAXXL),16.95,,,SKIP,,,supplier is out of stock
 MY000326,Compatible Canon 726 Extra High Capacity Black Toner Cartridge (3483B002AAXXL),17.39,,,SKIP,,,supplier is out of stock
@@ -1755,6 +1750,7 @@ MY001100,Compatible Konica Minolta TN217 Black Toner Cartridge (A202051 / A20203
 MY001101,Compatible Konica Minolta TN321C Cyan Toner Cartridge (A33K450),41.19,41.19,0.0,NO CHANGE,,,
 MY001102,Compatible Konica Minolta TN321M Magenta Toner Cartridge (A33K350),40.95,40.95,0.0,NO CHANGE,,,
 MY001103,Compatible Konica Minolta TN321Y Yellow Toner Cartridge (A33K250),41.19,41.19,0.0,NO CHANGE,,,
+MY001104,Compatible HP 301XL High Capacity Colour Ink Cartridge (CH564EE),23.95,23.95,0.0,NO CHANGE,,,
 MY001105,Compatible Xerox 006R04356 Black Toner Cartridge,30.89,30.89,0.0,NO CHANGE,,,
 MY001106,Compatible Xerox 006R04357 Cyan Toner Cartridge,30.95,30.95,0.0,NO CHANGE,,,
 MY001107,Compatible Xerox 006R04358 Magenta Toner Cartridge,30.95,30.95,0.0,NO CHANGE,,,
@@ -2744,7 +2740,9 @@ MY003585,Compatible Epson T04B1 High Capacity Black Ink Cartridge (C13T04B140 / 
 MY003828,Compatible Epson T04B2 High Capacity Cyan Ink Cartridge (C13T04B240 / C13T04B24N),57.29,57.29,0.0,NO CHANGE,,,
 MY003119,Compatible Epson T04B3 High Capacity Magenta Ink Cartridge (C13T04B340 / C13T04B34N),56.89,56.89,0.0,NO CHANGE,,,
 MY003323,Compatible Epson T04B4 High Capacity Yellow Ink Cartridge (C13T04B440 / C13T04B44N),57.09,57.09,0.0,NO CHANGE,,,
+MY003607,Compatible Epson T9441 Black Ink Cartridge (C13T944140),25.95,25.95,0.0,NO CHANGE,,,
 MY003851,Compatible Epson T9442 Cyan Ink Cartridge (C13T944240),21.95,21.95,0.0,NO CHANGE,,,
+MY003153,Compatible Epson T9443 Magenta Ink Cartridge (C13T944340),25.95,25.95,0.0,NO CHANGE,,,
 MY003370,Compatible Epson T9444 Yellow Ink Cartridge (C13T944440),21.95,21.95,0.0,NO CHANGE,,,
 MY003608,Compatible Epson T9451 High Capacity Black Ink Cartridge (C13T945140),22.69,22.69,0.0,NO CHANGE,,,
 MY003852,Compatible Epson T9452 High Capacity Cyan Ink Cartridge (C13T945240),23.29,23.29,0.0,NO CHANGE,,,
@@ -4509,8 +4507,8 @@ MY004558,Compatible Xerox 106R03922 Extra High Capacity Yellow Toner Cartridge,3
 MY003764,Compatible Xerox 006R04386 Yellow Toner Cartridge,86.39,86.39,0.0,NO CHANGE,,,
 MY004754,Compatible Xerox 006R01824 Black Toner Cartridge,96.39,96.39,0.0,NO CHANGE,,,
 MY005017,Compatible Xerox 006R01825 Cyan Toner Cartridge,59.59,59.59,0.0,NO CHANGE,,,
-MY004323,Compatible Xerox 006R01826 Magenta Toner Cartridge,59.69,59.69,0.0,NO CHANGE,,,will be put back on sale
-MY004537,Compatible Xerox 006R01827 Yellow Toner Cartridge,59.39,59.39,0.0,NO CHANGE,,,will be put back on sale
+MY004323,Compatible Xerox 006R01826 Magenta Toner Cartridge,59.69,59.69,0.0,NO CHANGE,,,
+MY004537,Compatible Xerox 006R01827 Yellow Toner Cartridge,59.39,59.39,0.0,NO CHANGE,,,
 MY004785,Compatible Xerox 106R03580 Black Toner Cartridge,18.95,18.95,0.0,NO CHANGE,,,
 MY004786,Compatible Xerox 106R03582 High Capacity Black Toner Cartridge,19.95,19.95,0.0,NO CHANGE,,,
 MY004787,Compatible Xerox 106R03584 Extra High Capacity Black Toner Cartridge,23.19,23.19,0.0,NO CHANGE,,,
@@ -5038,6 +5036,7 @@ MY001471,Compatible Epson T755XL High Capacity CMYK 4 Colour Ink Cartridge Multi
 MY001475,Compatible Konica Minolta TN214 High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN214K/ TN214C/ TN214M/ TN214Y),171.00,171.00,0.0,NO CHANGE,,,
 MY001478,Compatible Ricoh GC21H High Capacity CMYK 4 Colour Gel Ink Cartridge Multipack (405536/ 405537/ 405538/ 405547),54.29,54.29,0.0,NO CHANGE,,,
 MY001479,Compatible Ricoh GC31H High Capacity CMYK 4 Colour Gel Ink Cartridge Multipack (405701/ 405706/ 405703/ 405708),56.59,56.59,0.0,NO CHANGE,,,
+MY001485,Compatible Xerox 006R0182 CMYK 4 Colour Toner Cartridge Multipack (006R01824/ 006R01825/ 006R01826/ 006R01827),268.00,268.00,0.0,NO CHANGE,,,
 MY001486,Compatible Xerox 106R0065 CMYK 4 Colour Toner Cartridge Multipack (106R00652/ 106R00653/ 106R00654/ 106R00655),193.00,193.00,0.0,NO CHANGE,,,
 MY001487,Compatible Xerox 106R0116 High Capacity CMYK 4 Colour Toner Cartridge Multipack (106R01163/ 106R01160/ 106R01161/ 106R01162),147.00,147.00,0.0,NO CHANGE,,,
 MY001488,Compatible Xerox 106R0120 CMYK 4 Colour Toner Cartridge Multipack (106R01203/ 106R01206/ 106R01204/ 106R01205),67.79,67.79,0.0,NO CHANGE,,,
@@ -5126,6 +5125,7 @@ MY001678,Compatible Epson T032 CMYK 4 Colour Ink Cartridge Multipack (T0321/ T03
 MY001679,Compatible Epson T0321 / T042 CMYK 4 Colour Ink Cartridge Multipack (T0321/ T0422/ T0423/ T0424),25.69,25.69,0.0,NO CHANGE,,,
 MY001680,Compatible Epson T0431 / T044 CMYK 4 Colour Ink Cartridge Multipack (T0431/ T0442/ T0443/ T0444),26.95,26.95,0.0,NO CHANGE,,,
 MY001681,Compatible Epson T04B High Capacity CMYK 4 Colour Ink Cartridge Multipack (T04B14N/ T04B24N/ T04B34N/ T04B44N),223.00,223.00,0.0,NO CHANGE,,,
+MY001684,Compatible Epson T944 CMYK 4 Colour Ink Cartridge Multipack (T9441/ T9442/ T9443/ T9444),85.09,85.09,0.0,NO CHANGE,,,
 MY001685,Compatible Epson T945 High Capacity CMYK 4 Colour Ink Cartridge Multipack (T9451/ T9452/ T9453/ T9454),87.39,87.39,0.0,NO CHANGE,,,
 MY001686,Compatible Epson T9461 / T945 Extra High Capacity CMYK 4 Colour Ink Cartridge Multipack (T9461/ T9452/ T9453/ T9454),106.00,106.00,0.0,NO CHANGE,,,
 MY001687,Compatible Epson T973 High Capacity CMYK 4 Colour Ink Cartridge Multipack (T97310N/ T97320N/ T97330N/ T97340N),369.00,369.00,0.0,NO CHANGE,,,

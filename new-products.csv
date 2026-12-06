@@ -31,8 +31,8 @@ Badger,Badger: IJ-T5445LC-PIG,C13T544500,IJ Compat Epson C13T544500 (T5445) Ligh
 Badger,Badger: IJ-T5446LM-PIG,C13T544600,IJ Compat Epson C13T544600 (T5446) Light Magenta Pigmented Cartridge,5,MY001561,Compatible Epson T5446 Dye Light Magenta Ink Cartridge (C13T544600),on sale,
 Badger,Badger: IJ-T5447LBK-PIG,C13T544700,IJ Compat Epson C13T544700 (T5447) Light Black Pigmented Cartridge,14,MY001854,Compatible Epson T5447 Dye Light Black Ink Cartridge (C13T544700),on sale,
 Badger,Badger: IJ-T5448MBK-PIG,C13T544800,IJ Compat Epson C13T544800 (T5448) Matt Black Pigmented Cartridge,7,MY001855,Compatible Epson T5448 Dye Matte Black Ink Cartridge (C13T544800),on sale,
-Badger,Badger: IJ-363XLM,C8772EE,IJ Compat HP C8772XL (363XL) Magenta Cartridge 18ml,32,MY004930,Compatible HP 363 Magenta Ink Cartridge (C8772EE),on sale,
-Badger,Badger: IJ-363XLLC,C8774EE,IJ Compat HP C8774XL (363XL) Light Cyan Cartridge 18ml,62,MY004302,Compatible HP 363 Light Cyan Ink Cartridge (C8774EE),on sale,
+Badger,Badger: IJ-363XLM,C8772EE,IJ Compat HP C8772XL (363XL) Magenta Cartridge 18ml,31,MY004930,Compatible HP 363 Magenta Ink Cartridge (C8772EE),on sale,
+Badger,Badger: IJ-363XLLC,C8774EE,IJ Compat HP C8774XL (363XL) Light Cyan Cartridge 18ml,61,MY004302,Compatible HP 363 Light Cyan Ink Cartridge (C8774EE),on sale,
 Badger,Badger: IJ-KD-30BK,3952363,IJ Compat Kodak 3952330 (30) Black Cartridge 0k47,270,MY004504,Compatible Kodak 30XL High Capacity Black Ink Cartridge (3952363),on sale,
 Badger,Badger: IJ-KD-30BK-DYE,3952363,IJ Compat Kodak 3952330 (30) Black Dye Cartridge 0k47,227,MY004504,Compatible Kodak 30XL High Capacity Black Ink Cartridge (3952363),on sale,
 Badger,Badger: IJ-KD-10BK,3949922,IJ Compat Kodak 8955916 (10) Black Cartridge,179,MY004503,Compatible Kodak 10XL High Capacity Black Ink Cartridge (3949922),on sale,
@@ -100,7 +100,7 @@ Badger,Badger: IJ-T-Q1338XX,Q1338XX,IJ Compat with HP Q1338A (38XX) Black Toner 
 Badger,Badger: IJ-T-Q1339XX,Q1339XX,IJ Compat with HP Q1339X (39XX) Black Toner Cart 28k,0,MY005095,Compatible HP 39X High Capacity Black Toner Cartridge (Q1339X),on sale,
 Badger,Badger: IJ-T-Q5949XX,Q5949XX,IJ Compat with HP Q5949X (49XX) Black Toner Cart Ultra Hi Cap 1320 11k,0,MY000629,Compatible HP 49X High Capacity Black Toner Cartridge (Q5949X),on sale,
 Badger,Badger: IJ-T-W220X-SET4,W2200X,IJ Compat with HP W2200X (220X) W2201X (220X) W2202X (220X) W2203X (220X) Set of 4 Toners,0,MY000547,Compatible HP 220X High Capacity Black Toner Cartridge (W2200X),on sale,
-Badger,Badger: IJ-302XL/304XLC,B7RT8AE,IJ Reman HP 302XL/304XL Tri-Colour High Capacity Ink Cartridge - B7RT8AE,0,MY000571,Compatible HP 304XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (N9K08AE / N9K07AE),on sale,MY000560 Compatible HP 302XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (F6U68AE / F6U67AE)
+Badger,Badger: IJ-302XL/304XLC,B7RT8AE,IJ Reman HP 302XL/304XL Tri-Colour High Capacity Ink Cartridge - B7RT8AE,0,MY000560,Compatible HP 302XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (F6U68AE / F6U67AE),on sale,MY000571 Compatible HP 304XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (N9K08AE / N9K07AE)
 Badger,Badger: UB-EBI-100MB,,UB Comp EpsonUniv. Blk 100ml Ink,0,MY004502,Compatible HP GT51 High Capacity Black Ink Bottle (M0H57AE 100ml),on sale,MY001859 Compatible HP GT51 / GT52 CMYK 4 Colour Ink Bottle Multipack (M0H57AE 100ml/ M0H54AE/ M0H55AE/ M0H56AE)
 CTS,CTS: D11112421,TN2420D,Comp Brother HL-L2350 Hi Yld Toner TN2420 Dual Pack CHIPPED,0,MY000078,Compatible Brother TN-2420 High Capacity Black Toner Cartridge (TN2420),on sale,MY000079 Compatible Brother TN-2420 Extra High Capacity Black Toner Cartridge (TN2420XXL)
 CTS,CTS: 23515442,23515442,Comp Canon CL-576XL High Capacity Tri-Colour Ink Ctg 5441C001,0,MY000354,Compatible Canon PG-575XL / CL-576XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (5437C001 / 5441C001),on sale,
@@ -462,7 +462,7 @@ Badger,Badger: IJ-T-C748H2CG,C748H2CG,IJ Compat with Lexmark 0C748H2CG Cyan Tone
 Badger,Badger: IJ-T-C748H2MG,C748H2MG,IJ Compat with Lexmark 0C748H2MG Magenta Toner Cart,4,,,,
 Badger,Badger: IJ-T-C748H2YG,C748H2YG,IJ Compat with Lexmark 0C748H2YG Yellow Toner Cart,4,,,,
 Badger,Badger: IJ-T-0E360H11E,0E360H11E,IJ Compat with Lexmark 0E360H11E Black Toner Cart,14,,,,
-Badger,Badger: IJ-T-0T650A21E,T650A21E,IJ Compat with Lexmark 0T650A21E Black Toner Cart T650,9,,,,
+Badger,Badger: IJ-T-0T650A21E,T650A21E,IJ Compat with Lexmark 0T650A21E Black Toner Cart T650,8,,,,
 Badger,Badger: IJ-T-0T650H21E,T650H21E,IJ Compat with Lexmark 0T650H21E Black Toner Cart T650,8,,,,
 Badger,Badger: IJ-T-12036SE,12036SE,IJ Compat with Lexmark 12036SE Black Toner Cart E120/N,114,,,,
 Badger,Badger: IJ-T-12A6730,12A6730,IJ Compat with Lexmark 12A6730 Black Toner Cart 7k5,4,,,,
@@ -720,7 +720,7 @@ Badger,Badger: IJ-88C,C9386AE,IJ Reman HP C9386AE (88) Cyan Cartridge,19,,,,
 Badger,Badger: IJ-88Y,C9388AE,IJ Reman HP C9388AE (88) Yellow Cartridge,7,,,,
 Badger,Badger: IJ-110C,CB304AE,IJ Reman HP CB304AE (110) Colour Cartridge,6,,,,
 Badger,Badger: IJ-364PB,CB317EE,IJ Reman HP CB317EE (364) Photo Black Cartridge,13,,,,
-Badger,Badger: IJ-364C,CB318EE,IJ Reman HP CB318EE (364) Cyan Cartridge,141,,,,
+Badger,Badger: IJ-364C,CB318EE,IJ Reman HP CB318EE (364) Cyan Cartridge,140,,,,
 Badger,Badger: IJ-364M,CB319EE,IJ Reman HP CB319EE (364) Magenta Cartridge,141,,,,
 Badger,Badger: IJ-364Y,CB320EE,IJ Reman HP CB320EE (364) Yellow Cartridge,315,,,,
 Badger,Badger: IJ-350B,CB335EE,IJ Reman HP CB335EE (350) Black Cartridge,32,,,,
