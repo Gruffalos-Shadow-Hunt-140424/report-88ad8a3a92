@@ -1,8 +1,12 @@
 ﻿SKU,Product,Old price,New price,Change %,Action,Special price: was,Special price ends,Note
-MY005032,Compatible Xerox 106R03760 High Capacity Cyan Toner Cartridge,41.09,60.95,48.3,CHANGE,,,
-MY005424,Compatible Xerox 013R00690 Black Drum Unit,58.69,53.69,-8.5,CHANGE,,,will be put back on sale
-MY001948,Compatible Canon CLI-42PM Photo Magenta Ink Cartridge (6389B001),16.95,15.95,-5.9,CHANGE,,,
-MY001579,Compatible Xerox 106R037 High Capacity CMYK 4 Colour Toner Cartridge Multipack (106R03757/ 106R03760/ 106R03759/ 106R03758),159.00,160.00,0.6,CHANGE,,,
+MY000197,Compatible Brother TN821XLM High Capacity Magenta Toner Cartridge,36.29,42.29,16.5,CHANGE,,,
+MY005449,Compatible OKI 44844472 Black Drum Unit,156.00,168.00,7.7,CHANGE,,,
+MY004800,Compatible Xerox 106R03942 High Capacity Black Toner Cartridge,53.39,56.95,6.7,CHANGE,,,
+MY000194,Compatible Brother TN821XL High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN821XLBK/ TN821XLC/ TN821XLM/ TN821XLY),157.00,163.00,3.8,CHANGE,,,
+MY000383,Compatible Dell 8PTH4 High Capacity Black Toner Cartridge (593-BBBJ),34.19,34.69,1.5,CHANGE,,,
+MY000549,Compatible HP 220X High Capacity Cyan Toner Cartridge (W2201X),40.59,41.09,1.2,CHANGE,,,
+MY001655,Compatible Canon CLI-42 8 Colour Ink Cartridge Multipack (6384B001/ 6385B001/ 6386B001/ 6387B001/ 6388B001/ 6389B001/ 6390B001/ 6391B001),65.95,65.39,-0.8,CHANGE,,,
+MY000548,Compatible HP 220X High Capacity CMYK 4 Colour Toner Cartridge Multipack (W2200X/ W2201X/ W2203X/ W2202X),156.00,157.00,0.6,CHANGE,,,
 MY000302,Compatible Canon 712 Extra High Capacity Black Toner Cartridge (1870B002AAXXL),16.95,,,SKIP,,,supplier is out of stock
 MY000304,Compatible Canon 713 Extra High Capacity Black Toner Cartridge (1871B002AAXXL),16.95,,,SKIP,,,supplier is out of stock
 MY000326,Compatible Canon 726 Extra High Capacity Black Toner Cartridge (3483B002AAXXL),17.39,,,SKIP,,,supplier is out of stock
@@ -12,12 +16,14 @@ MY000596,Compatible HP 35X Extra High Capacity Black Toner Cartridge (CB435XXXL)
 MY000598,Compatible HP 36X Extra High Capacity Black Toner Cartridge (CB436XXXL),16.95,,,SKIP,,,supplier is out of stock
 MY000688,Compatible HP 78A Extra High Capacity Black Toner Cartridge (CE278AXXL),17.69,,,SKIP,,,supplier is out of stock
 MY000698,Compatible HP 85X Extra High Capacity Black Toner Cartridge (CE285XXXL),16.95,,,SKIP,,,supplier is out of stock
+MY000054,Compatible Brother TN-1050 Extra High Capacity Black Toner Cartridge (TN1050XL),17.69,,,SKIP,,,supplier is out of stock; will be set to sold out
 MY000063,Compatible Brother TN-2220 Super High Capacity Black Toner Cartridge (TN2220XXXL),18.29,,,SKIP,,,supplier is out of stock
 MY000113,Compatible Brother TN-3060 Extra High Capacity Black Toner Cartridge (TN3060XXL),24.95,,,SKIP,,,supplier is out of stock
 MY000115,Compatible Brother TN-3170 Extra High Capacity Black Toner Cartridge (TN3170XXL),24.95,,,SKIP,,,supplier is out of stock
 MY000133,Compatible Brother TN-3280 Extra High Capacity Black Toner Cartridge (TN3280XXL),24.95,,,SKIP,,,supplier is out of stock
 MY000170,Compatible Brother TN-7600 Extra High Capacity Black Toner Cartridge (TN7600XXL),24.95,,,SKIP,,,supplier is out of stock
 MY001097,Compatible HP 308 Colour Ink Cartridge (7FP20UE),45.19,,,SKIP,,,supplier is out of stock
+MY001098,Compatible HP 308e High Capacity Black Ink Cartridge (7FP22UE),45.29,,,SKIP,,,supplier is out of stock; will be set to sold out
 MY001111,Compatible HP 308e High Capacity Black & HP 308 Tri-Colour Ink Cartridge Multipack (7FP22UE / 7FP20UE),85.39,,,SKIP,,,supplier is out of stock
 MY004349,Compatible Brother TN-04C Cyan Toner Cartridge (TN04C),84.89,,,SKIP,,,supplier is out of stock
 MY004350,Compatible Epson S050149 Black Toner Cartridge,50.95,,,SKIP,,,supplier is out of stock
@@ -215,7 +221,7 @@ MY003204,Compatible Dell Series 6 Colour Ink Cartridge (JF333),19.95,,,SKIP,,,su
 MY004351,Compatible HP 03A Black Toner Cartridge (C3903A),44.39,,,SKIP,,,supplier is out of stock
 MY004382,Compatible HP 74A Black Toner Cartridge (92274A),56.95,,,SKIP,,,supplier is out of stock
 MY005197,Compatible HP C4191A Black Toner Cartridge,72.69,,,SKIP,,,supplier is out of stock
-MY005304,Compatible HP C4192A Cyan Toner Cartridge,83.39,,,SKIP,,,supplier is out of stock; will be set to sold out
+MY005304,Compatible HP C4192A Cyan Toner Cartridge,83.39,,,SKIP,,,supplier is out of stock
 MY005333,Compatible HP 332A Black Imaging Drum (W1332A),28.95,,,SKIP,,,supplier is out of stock
 MY005332,Compatible HP 104A Black Imaging Drum (W1104A),77.79,,,SKIP,,,supplier is out of stock
 MY005444,Compatible HP CF065A Maintenance Kit,245.00,,,SKIP,,,supplier is out of stock
@@ -532,7 +538,7 @@ MY003759,Compatible Samsung SCX-5315R2 Black Drum Unit (SCX-5315R2/ELS),86.89,,,
 MY004755,Compatible Xerox 006R04399 Black Toner Cartridge,72.29,,,SKIP,,,supplier is out of stock
 MY004752,Compatible Xerox 006R01449 Black Toner Cartridge,87.29,,,SKIP,,,supplier is out of stock
 MY005027,Compatible Xerox 106R03502 Cyan Toner Cartridge,19.29,,,SKIP,,,supplier is out of stock
-MY004555,Compatible Xerox 106R03875 Extra High Capacity Yellow Toner Cartridge,33.39,,,SKIP,,,supplier is out of stock; will be set to sold out
+MY004555,Compatible Xerox 106R03875 Extra High Capacity Yellow Toner Cartridge,33.39,,,SKIP,,,supplier is out of stock
 MY004030,Compatible Xerox 006R04383 Black Toner Cartridge,86.59,,,SKIP,,,supplier is out of stock
 MY004244,Compatible Xerox 006R04384 Cyan Toner Cartridge,86.59,,,SKIP,,,supplier is out of stock
 MY003482,Compatible Xerox 006R04385 Magenta Toner Cartridge,86.59,,,SKIP,,,supplier is out of stock
@@ -615,7 +621,7 @@ MY001481,Compatible Ricoh Type M2 CMYK 4 Colour Toner Cartridge Multipack (88530
 MY001482,Compatible Ricoh Type P2 CMYK 4 Colour Toner Cartridge Multipack (885482/ 888238/ 885484/ 885483),378.00,,,SKIP,,,supplier is out of stock
 MY001484,Compatible Xerox 006R0139 CMYK 4 Colour Toner Cartridge Multipack (006R01395/ 006R01398/ 006R01397/ 006R01396),305.00,,,SKIP,,,supplier is out of stock
 MY001492,Compatible Xerox 106R0350 CMYK 4 Colour Toner Cartridge Multipack (106R03500/ 106R03502/ 106R03503/ 106R03501),75.95,,,SKIP,,,supplier is out of stock
-MY001496,Compatible Xerox 106R0387 Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (106R03876/ 106R03873/ 106R03874/ 106R03875),128.00,,,SKIP,,,supplier is out of stock; will be set to sold out
+MY001496,Compatible Xerox 106R0387 Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (106R03876/ 106R03873/ 106R03874/ 106R03875),128.00,,,SKIP,,,supplier is out of stock
 MY001503,Compatible Epson T580 9 Colour Ink Cartridge Multipack (T5801/ T5802/ T5803/ T5804/ T5805/ T5806/ T5807/ T5808/ T5809),322.00,,,SKIP,,,supplier is out of stock
 MY001504,Compatible Epson T890 CMYK 4 Colour Ink Cartridge Multipack (C13T890100/ C13T890200/ C13T890300/ C13T890300),442.00,,,SKIP,,,supplier is out of stock
 MY001512,Compatible Lexmark 15G042 High Capacity CMYK 4 Colour Toner Cartridge Multipack (15G042K/ 15G042C/ 15G042M/ 15G042Y),811.00,,,SKIP,,,supplier is out of stock
@@ -863,7 +869,6 @@ MY000407,Compatible Dell XY7N4 Yellow Toner Cartridge (593-11131),15.95,15.95,0.
 MY000365,Compatible Dell 593-11140 High Capacity Black Toner Cartridge,15.95,15.95,0.0,NO CHANGE,,,
 MY000368,Compatible Dell 593-11143 High Capacity Yellow Toner Cartridge,15.95,15.95,0.0,NO CHANGE,,,
 MY000385,Compatible Dell C3NTP High Capacity Black Toner Cartridge (593-11167),25.69,25.69,0.0,NO CHANGE,,,
-MY000383,Compatible Dell 8PTH4 High Capacity Black Toner Cartridge (593-BBBJ),34.19,34.19,0.0,NO CHANGE,,,
 MY000408,Compatible Dell YR3W3 High Capacity Yellow Toner Cartridge (593-BBBR),16.95,16.95,0.0,NO CHANGE,,,
 MY000403,Compatible Dell RD80W Extra High Capacity Black Toner Cartridge (593-BBBU),16.95,16.95,0.0,NO CHANGE,,,
 MY000373,Compatible Dell 593-BBLN Black Toner Cartridge,15.95,15.95,0.0,NO CHANGE,,,
@@ -1121,7 +1126,6 @@ MY000835,Compatible Kyocera TK-580K Black Toner Cartridge (1T02KT0NL0),22.79,22.
 MY000837,Compatible Kyocera TK-580Y Yellow Toner Cartridge (1T02KTANL0),19.95,19.95,0.0,NO CHANGE,,,
 MY000843,Compatible Kyocera TK-7105 Black Toner Cartridge (1T02P80NL0),42.09,42.09,0.0,NO CHANGE,,,
 MY000844,Compatible Kyocera TK-715 Black Toner Cartridge (1T02GR0EU0),61.79,61.79,0.0,NO CHANGE,,,
-MY000054,Compatible Brother TN-1050 Extra High Capacity Black Toner Cartridge (TN1050XL),17.69,17.69,0.0,NO CHANGE,,,
 MY000053,Compatible Brother TN-1050 Black Toner Cartridge (TN1050),15.95,15.95,0.0,NO CHANGE,,,
 MY000055,Compatible Brother TN-1150 Black Toner Cartridge (TN1150),22.39,22.39,0.0,NO CHANGE,,,
 MY000056,Compatible Brother TN-2000 Black Toner Cartridge (TN2000),16.95,16.95,0.0,NO CHANGE,,,
@@ -1530,7 +1534,6 @@ MY000160,Compatible Brother TN-625XLM High Capacity Magenta Toner Cartridge (TN6
 MY000164,Compatible Brother TN-625XXLC Extra High Capacity Cyan Toner Cartridge (TN625XXLC),44.79,44.79,0.0,NO CHANGE,,,
 MY000165,Compatible Brother TN-625XXLM Extra High Capacity Magenta Toner Cartridge (TN625XXLM),44.79,44.79,0.0,NO CHANGE,,,
 MY000196,Compatible Brother TN821XLC High Capacity Cyan Toner Cartridge,42.29,42.29,0.0,NO CHANGE,,,
-MY000197,Compatible Brother TN821XLM High Capacity Magenta Toner Cartridge,36.29,36.29,0.0,NO CHANGE,,,
 MY000201,Compatible Brother TN821XXLC Extra High Capacity Cyan Toner Cartridge,39.95,39.95,0.0,NO CHANGE,,,
 MY000202,Compatible Brother TN821XXLM Extra High Capacity Magenta Toner Cartridge,40.29,40.29,0.0,NO CHANGE,,,
 MY000173,Compatible Brother TN-900C Extra High Capacity Cyan Toner Cartridge (TN900C),20.79,20.79,0.0,NO CHANGE,,,
@@ -1556,7 +1559,6 @@ MY000539,Compatible HP 219X High Capacity Cyan Toner Cartridge (W2191X),54.39,54
 MY000535,Compatible HP 219A Magenta Toner Cartridge (W2193A),51.95,51.95,0.0,NO CHANGE,,,
 MY000540,Compatible HP 219X High Capacity Magenta Toner Cartridge (W2193X),54.89,54.89,0.0,NO CHANGE,,,
 MY000544,Compatible HP 220A Cyan Toner Cartridge (W2201A),38.09,38.09,0.0,NO CHANGE,,,
-MY000549,Compatible HP 220X High Capacity Cyan Toner Cartridge (W2201X),40.59,40.59,0.0,NO CHANGE,,,will be put back on sale
 MY000545,Compatible HP 220A Magenta Toner Cartridge (W2203A),38.09,38.09,0.0,NO CHANGE,,,
 MY000550,Compatible HP 220X High Capacity Magenta Toner Cartridge (W2203X),40.59,40.59,0.0,NO CHANGE,,,
 MY000504,Compatible HP 207A Cyan Toner Cartridge (W2211A),27.39,27.39,0.0,NO CHANGE,,,
@@ -1595,7 +1597,6 @@ MY000683,Compatible HP 657X High Capacity CMYK 4 Colour Toner Cartridge Multipac
 MY000678,Compatible HP 656X High Capacity CMYK 4 Colour Toner Cartridge Multipack (CF460X/ CF461X/ CF463X/ HPCF462X),261.00,261.00,0.0,NO CHANGE,,,
 MY000641,Compatible HP 508X High Capacity CMYK 4 Colour Toner Cartridge Multipack (CF360X/ CF361X/ CF363X/ CF362X),149.00,149.00,0.0,NO CHANGE,,,
 MY000620,Compatible HP 415X High Capacity CMYK 4 Colour Toner Cartridge Multipack (W2030X/ W2031X/ W2033X/ W2032X),125.00,125.00,0.0,NO CHANGE,,,
-MY000548,Compatible HP 220X High Capacity CMYK 4 Colour Toner Cartridge Multipack (W2200X/ W2201X/ W2203X/ W2202X),156.00,156.00,0.0,NO CHANGE,,,will be put back on sale
 MY000538,Compatible HP 219X High Capacity CMYK 4 Colour Toner Cartridge Multipack (W2190X/ W2191X/ W2193X/ W2192X),213.00,213.00,0.0,NO CHANGE,,,
 MY000523,Compatible HP 213X High Capacity CMYK 4 Colour Toner Cartridge Multipack (W2130X/ W2131X/ W2133X/ W2132X),374.00,374.00,0.0,NO CHANGE,,,
 MY000518,Compatible HP 212X High Capacity CMYK 4 Colour Toner Cartridge Multipack (W2120X/ W2121X/ W2123X/ W2122X),191.00,191.00,0.0,NO CHANGE,,,
@@ -1620,7 +1621,6 @@ MY000220,Compatible Canon 045H High Capacity CMYK 4 Colour Toner Cartridge Multi
 MY000212,Compatible Canon 040H High Capacity CMYK 4 Colour Toner Cartridge Multipack (0461C001/ 0459C001/ 0457C001/ 0455C001),149.00,149.00,0.0,NO CHANGE,,,
 MY000171,Compatible Brother TN-900 Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN900BK/ TN900C/ TN900M/ TN900Y),75.59,75.59,0.0,NO CHANGE,,,
 MY000199,Compatible Brother TN821XXL Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN821XXLBK/ TN821XXLC/ TN821XXLM/ TN821XXLY),154.00,154.00,0.0,NO CHANGE,,,
-MY000194,Compatible Brother TN821XL High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN821XLBK/ TN821XLC/ TN821XLM/ TN821XLY),157.00,157.00,0.0,NO CHANGE,,,
 MY000162,Compatible Brother TN-625XXL Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN625XXLBK/ TN625XXLC/ TN625XXLM/ TN625XXLY),172.00,172.00,0.0,NO CHANGE,,,
 MY000157,Compatible Brother TN-625XL High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN625XLBK/ TN625XLC/ TN625XLM/ TN625XLY),160.00,160.00,0.0,NO CHANGE,,,
 MY000189,Compatible Brother TN426 Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (TN426BK/ TN426C/ TN426M/ TN426Y),83.19,83.19,0.0,NO CHANGE,,,
@@ -1719,7 +1719,6 @@ MY001093,Compatible Konica Minolta TN514K Black Toner Cartridge (A9E8150 / A9E81
 MY001094,Compatible Konica Minolta TN514Y Yellow Toner Cartridge (A9E8250 / A9E82D0),81.69,81.69,0.0,NO CHANGE,,,
 MY001095,Compatible Konica Minolta TN514M Magenta Toner Cartridge (A9E8350 / A9E83D0),81.39,81.39,0.0,NO CHANGE,,,
 MY001096,Compatible Konica Minolta TN514C Cyan Toner Cartridge (A9E8450 / A9E84D0),81.69,81.69,0.0,NO CHANGE,,,
-MY001098,Compatible HP 308e High Capacity Black Ink Cartridge (7FP22UE),45.29,45.29,0.0,NO CHANGE,,,
 MY001099,Compatible Konica Minolta TN321K Black Toner Cartridge (A33K150),38.19,38.19,0.0,NO CHANGE,,,
 MY001100,Compatible Konica Minolta TN217 Black Toner Cartridge (A202051 / A202031),32.59,32.59,0.0,NO CHANGE,,,
 MY001101,Compatible Konica Minolta TN321C Cyan Toner Cartridge (A33K450),41.19,41.19,0.0,NO CHANGE,,,
@@ -2029,6 +2028,7 @@ MY003799,Compatible Canon CLI-42C Cyan Ink Cartridge (6385B001),15.95,15.95,0.0,
 MY003039,Compatible Canon CLI-42M Magenta Ink Cartridge (6386B001),15.95,15.95,0.0,NO CHANGE,,,
 MY003257,Compatible Canon CLI-42Y Yellow Ink Cartridge (6387B001),15.95,15.95,0.0,NO CHANGE,,,
 MY002390,Compatible Canon CLI-42PC Photo Cyan Ink Cartridge (6388B001),15.95,15.95,0.0,NO CHANGE,,,
+MY001948,Compatible Canon CLI-42PM Photo Magenta Ink Cartridge (6389B001),15.95,15.95,0.0,NO CHANGE,,,
 MY003526,Compatible Canon CLI-8Y Yellow Ink Cartridge (0623B001),15.95,15.95,0.0,NO CHANGE,,,
 MY002561,Compatible Canon PGI-9PC Photo Cyan Ink Cartridge (1038B001),15.95,15.95,0.0,NO CHANGE,,,
 MY003202,Compatible Canon PG-50 High Capacity Black Ink Cartridge (0616B001),21.95,21.95,0.0,NO CHANGE,,,
@@ -3978,7 +3978,6 @@ MY005402,Compatible OKI 44844408 Black Drum Unit,75.95,75.95,0.0,NO CHANGE,,,
 MY005429,Compatible OKI 44844407 Cyan Drum Unit,73.89,73.89,0.0,NO CHANGE,,,
 MY005310,Compatible OKI 44844406 Magenta Drum Unit,73.95,73.95,0.0,NO CHANGE,,,
 MY005378,Compatible OKI 44844405 Yellow Drum Unit,79.19,79.19,0.0,NO CHANGE,,,
-MY005449,Compatible OKI 44844472 Black Drum Unit,156.00,156.00,0.0,NO CHANGE,,,
 MY005453,Compatible OKI 44844471 Cyan Drum Unit,167.00,167.00,0.0,NO CHANGE,,,
 MY005439,Compatible OKI 44844469 Yellow Drum Unit,167.00,167.00,0.0,NO CHANGE,,,
 MY005452,Compatible OKI 1283601 Black Drum Unit,85.39,85.39,0.0,NO CHANGE,,,
@@ -4576,6 +4575,7 @@ MY005033,Compatible Xerox 106R03764 Cyan Toner Cartridge,65.59,65.59,0.0,NO CHAN
 MY004338,Compatible Xerox 106R03763 Magenta Toner Cartridge,65.39,65.39,0.0,NO CHANGE,,,
 MY004552,Compatible Xerox 106R03762 Yellow Toner Cartridge,65.39,65.39,0.0,NO CHANGE,,,
 MY004792,Compatible Xerox 106R03757 High Capacity Black Toner Cartridge,40.95,40.95,0.0,NO CHANGE,,,
+MY005032,Compatible Xerox 106R03760 High Capacity Cyan Toner Cartridge,60.95,60.95,0.0,NO CHANGE,,,
 MY004337,Compatible Xerox 106R03759 High Capacity Magenta Toner Cartridge,41.09,41.09,0.0,NO CHANGE,,,
 MY004551,Compatible Xerox 106R03758 High Capacity Yellow Toner Cartridge,40.95,40.95,0.0,NO CHANGE,,,
 MY004791,Compatible Xerox 106R03741 High Capacity Black Toner Cartridge,38.39,38.39,0.0,NO CHANGE,,,
@@ -4649,7 +4649,6 @@ MY004876,Compatible Xerox 013R00659 Magenta Drum Unit,109.00,109.00,0.0,NO CHANG
 MY005057,Compatible Xerox 013R00658 Yellow Drum Unit,109.00,109.00,0.0,NO CHANGE,,,
 MY005042,Compatible Xerox 13R00621 Black Toner Cartridge (013R00621),26.19,26.19,0.0,NO CHANGE,,,
 MY004799,Compatible Xerox 106R03940 Black Toner Cartridge,37.19,37.19,0.0,NO CHANGE,,,
-MY004800,Compatible Xerox 106R03942 High Capacity Black Toner Cartridge,53.39,53.39,0.0,NO CHANGE,,,
 MY004779,Compatible Xerox 106R02775 Black Toner Cartridge,23.39,23.39,0.0,NO CHANGE,,,
 MY004766,Compatible Xerox 106R01378 Black Toner Cartridge,35.69,35.69,0.0,NO CHANGE,,,
 MY004770,Compatible Xerox 106R01485 Black Toner Cartridge,18.95,18.95,0.0,NO CHANGE,,,
@@ -4676,6 +4675,7 @@ MY004057,Compatible Xerox 106R01533 Black Toner Cartridge,81.39,81.39,0.0,NO CHA
 MY002099,Compatible Xerox 106R02318 High Capacity Black Toner Cartridge (106R01535),95.39,95.39,0.0,NO CHANGE,,,
 MY004805,Compatible Xerox 108R01124 Waste Toner Cartridge,33.59,33.59,0.0,NO CHANGE,,,
 MY005186,Compatible Xerox 8R13061 Waste Toner Cartridge (008R13061),33.19,33.19,0.0,NO CHANGE,,,
+MY005424,Compatible Xerox 013R00690 Black Drum Unit,53.69,53.69,0.0,NO CHANGE,,,
 MY005376,Compatible Xerox 101R00555 Imaging Drum Unit,22.39,22.39,0.0,NO CHANGE,,,
 MY003307,Compatible Epson ERC-32 Black Impact Ribbon (C43S015371),15.95,15.95,0.0,NO CHANGE,,,
 MY003100,Compatible Epson ERC-23B Black Fabric Ribbon (C43S015360),15.95,15.95,0.0,NO CHANGE,,,
@@ -5075,6 +5075,7 @@ MY001573,Compatible Ricoh GC41 High Capacity CMYK 4 Colour Gel Ink Cartridge Mul
 MY001576,Compatible Xerox 106R015 CMYK 4 Colour Toner Cartridge Multipack (106R01506/ 106R01503/ 106R01504/ 106R01505),151.00,151.00,0.0,NO CHANGE,,,
 MY001577,Compatible Xerox 106R035 Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (106R03528/ 106R03530/ 106R03531/ 106R03529),110.00,110.00,0.0,NO CHANGE,,,
 MY001578,Compatible Xerox 106R037 Extra High Capacity CMYK 4 Colour Toner Cartridge Multipack (106R03737/ 106R03740/ 106R03739/ 106R03738),251.00,251.00,0.0,NO CHANGE,,,
+MY001579,Compatible Xerox 106R037 High Capacity CMYK 4 Colour Toner Cartridge Multipack (106R03757/ 106R03760/ 106R03759/ 106R03758),160.00,160.00,0.0,NO CHANGE,,,
 MY001580,Compatible Xerox 106R038 CMYK 4 Colour Toner Cartridge Multipack (106R03859/ 106R03860/ 106R03861/ 106R03862),77.09,77.09,0.0,NO CHANGE,,,
 MY001581,Compatible Xerox 106R040 CMYK 4 Colour Toner Cartridge Multipack (106R04041/ 106R04038/ 106R04039/ 106R04040),186.00,186.00,0.0,NO CHANGE,,,
 MY001582,Compatible Brother TN-130 CMYK 4 Colour Toner Cartridge Multipack (TN130BK/ TN130C/ TN130M/ TN130Y),144.00,144.00,0.0,NO CHANGE,,,
@@ -5334,7 +5335,6 @@ MY001531,Compatible Brother LC426 CMYK 4 Colour Ink Cartridge Multipack (LC426BK
 MY001534,Compatible Brother LC980 CMYK 4 Colour Ink Cartridge Multipack (LC980BK/ LC980C/ LC980M/ LC980Y),25.19,25.19,0.0,NO CHANGE,,,
 MY001551,Compatible Canon PGI-72 10 Colour Ink Cartridge Multipack (6404B001/ 6411B001/ 6409B001/ 6405B001/ 6402B001/ 6403B001/ 6407B001/ 6408B001/ 6410B001/ 6406B001),95.39,95.39,0.0,NO CHANGE,,,
 MY001653,Compatible Brother LC127XLBK / LC125XL High Capacity CMYK 4 Colour Ink Cartridge Multipack (LC127XLBK/ LC125XLC/ LC125XLM/ LC125XLY),31.09,31.09,0.0,NO CHANGE,,,
-MY001655,Compatible Canon CLI-42 8 Colour Ink Cartridge Multipack (6384B001/ 6385B001/ 6386B001/ 6387B001/ 6388B001/ 6389B001/ 6390B001/ 6391B001),65.95,65.95,0.0,NO CHANGE,,,
 MY001673,Compatible Canon PGI-1500XL High Capacity CMYK 4 Colour Ink Cartridge Multipack (9193B001/ 9194B001/ 9195B001/ 9182B001),31.29,31.29,0.0,NO CHANGE,,,
 MY001674,Compatible Canon PGI-2500XL High Capacity CMYK 4 Colour Ink Cartridge Multipack (9267B001/ 9266B001/ 9265B001/ 9254B001),32.59,32.59,0.0,NO CHANGE,,,
 MY001675,Compatible Canon PGI-9 10 Colour Ink Cartridge Multipack (1042B001/ 1041B001/ 1035B001/ 1036B001/ 1033B001/ 1034B001/ 1038B001/ 1039B001/ 1040B001/ 1037B001),77.59,77.59,0.0,NO CHANGE,,,
