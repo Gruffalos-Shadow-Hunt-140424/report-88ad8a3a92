@@ -1,6 +1,4 @@
 ﻿SKU,Product,Old price,New price,Change %,Action,Special price: was,Special price ends,Note
-MY004337,Compatible Xerox 106R03759 High Capacity Magenta Toner Cartridge,41.09,47.95,16.7,CHANGE,,,
-MY004165,Compatible Lexmark 74C2SC0 High Capacity Cyan Toner Cartridge,117.00,102.00,-12.8,CHANGE,,,
 MY000302,Compatible Canon 712 Extra High Capacity Black Toner Cartridge (1870B002AAXXL),16.95,,,SKIP,,,supplier is out of stock
 MY000304,Compatible Canon 713 Extra High Capacity Black Toner Cartridge (1871B002AAXXL),16.95,,,SKIP,,,supplier is out of stock
 MY000324,Compatible Canon 725 Extra High Capacity Black Toner Cartridge (3484B002AAXXL),16.95,,,SKIP,,,supplier is out of stock
@@ -3389,6 +3387,7 @@ MY004001,Compatible Lexmark X560H2CG High Capacity Cyan Toner Cartridge,71.69,71
 MY003233,Compatible Lexmark X560H2MG High Capacity Magenta Toner Cartridge,71.69,71.69,0.0,NO CHANGE,,,
 MY003473,Compatible Lexmark X560H2YG High Capacity Yellow Toner Cartridge,71.79,71.79,0.0,NO CHANGE,,,
 MY003972,Compatible Lexmark 74C2SK0 High Capacity Black Toner Cartridge,97.95,97.95,0.0,NO CHANGE,,,
+MY004165,Compatible Lexmark 74C2SC0 High Capacity Cyan Toner Cartridge,102.00,102.00,0.0,NO CHANGE,,,
 MY003448,Compatible Lexmark 74C2SM0 High Capacity Magenta Toner Cartridge,102.00,102.00,0.0,NO CHANGE,,,
 MY003710,Compatible Lexmark 74C2SY0 High Capacity Yellow Toner Cartridge,102.00,102.00,0.0,NO CHANGE,,,
 MY002367,Compatible Lexmark 74C2HK0 Extra High Capacity Black Toner Cartridge (74C2HKE),124.00,124.00,0.0,NO CHANGE,,,
@@ -4568,6 +4567,7 @@ MY004338,Compatible Xerox 106R03763 Magenta Toner Cartridge,65.39,65.39,0.0,NO C
 MY004552,Compatible Xerox 106R03762 Yellow Toner Cartridge,65.39,65.39,0.0,NO CHANGE,,,
 MY004792,Compatible Xerox 106R03757 High Capacity Black Toner Cartridge,40.95,40.95,0.0,NO CHANGE,,,
 MY005032,Compatible Xerox 106R03760 High Capacity Cyan Toner Cartridge,60.95,60.95,0.0,NO CHANGE,,,
+MY004337,Compatible Xerox 106R03759 High Capacity Magenta Toner Cartridge,47.95,47.95,0.0,NO CHANGE,,,
 MY004551,Compatible Xerox 106R03758 High Capacity Yellow Toner Cartridge,40.95,40.95,0.0,NO CHANGE,,,
 MY004791,Compatible Xerox 106R03741 High Capacity Black Toner Cartridge,38.39,38.39,0.0,NO CHANGE,,,
 MY005031,Compatible Xerox 106R03744 High Capacity Cyan Toner Cartridge,39.89,39.89,0.0,NO CHANGE,,,
