@@ -72,7 +72,7 @@ Badger,Badger: IJ-T-ML-D4550A,ML-D4550A/ELS,IJ Compat with Samsung ML-D4550A Bla
 Badger,Badger: IJ-T-ML-D4550B,ML-D4550B/ELS,IJ Compat with Samsung ML-D4550B Black Toner Cart,17,MY002675,Compatible Samsung M41 Black Ink Cartridge (INK-M41/ELS),on sale,MY002025 Compatible Samsung ML-1520 Black Toner Cartridge (ML-1520D3/ELS); MY000885 Compatible Samsung CLP-K300A Black Toner Cartridge (CLP-K300A/ELS)
 Badger,Badger: IJ-T-MLT-D2092S,MLT-D2092S/ELS,IJ Compat with Samsung MLT-D2092S Black Toner Cart,30,MY002675,Compatible Samsung M41 Black Ink Cartridge (INK-M41/ELS),on sale,MY002025 Compatible Samsung ML-1520 Black Toner Cartridge (ML-1520D3/ELS); MY000885 Compatible Samsung CLP-K300A Black Toner Cartridge (CLP-K300A/ELS)
 Badger,Badger: IJ-T-MLT-D307S,MLT-D307L/ELS,IJ Compat with Samsung MLT-D307S Black Toner Cart 7k,15,MY002675,Compatible Samsung M41 Black Ink Cartridge (INK-M41/ELS),on sale,MY002025 Compatible Samsung ML-1520 Black Toner Cartridge (ML-1520D3/ELS); MY000885 Compatible Samsung CLP-K300A Black Toner Cartridge (CLP-K300A/ELS)
-Badger,Badger: IJ-302XL/304XLC,B7RT8AE,IJ Reman HP 302XL/304XL Tri-Colour High Capacity Ink Cartridge - B7RT8AE,293,MY000560,Compatible HP 302XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (F6U68AE / F6U67AE),on sale,MY000571 Compatible HP 304XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (N9K08AE / N9K07AE)
+Badger,Badger: IJ-302XL/304XLC,B7RT8AE,IJ Reman HP 302XL/304XL Tri-Colour High Capacity Ink Cartridge - B7RT8AE,293,MY000571,Compatible HP 304XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (N9K08AE / N9K07AE),on sale,MY000560 Compatible HP 302XL High Capacity Black & Tri-Colour Ink Cartridge Multipack (F6U68AE / F6U67AE)
 Badger,Badger: UB-EBI-100MLM,,UB Comp EpsonUniv. L.Mag 100ml Ink,791,MY004502,Compatible HP GT51 High Capacity Black Ink Bottle (M0H57AE 100ml),on sale,MY001859 Compatible HP GT51 / GT52 CMYK 4 Colour Ink Bottle Multipack (M0H57AE 100ml/ M0H54AE/ M0H55AE/ M0H56AE)
 Badger,Badger: UB-EBI-100MM,,UB Comp EpsonUniv. Mag 100ml Ink,211,MY004502,Compatible HP GT51 High Capacity Black Ink Bottle (M0H57AE 100ml),on sale,MY001859 Compatible HP GT51 / GT52 CMYK 4 Colour Ink Bottle Multipack (M0H57AE 100ml/ M0H54AE/ M0H55AE/ M0H56AE)
 Badger,Badger: UB-UBI-100MLM,,UB Comp Universal L.Mag 100ml Ink,994,MY004502,Compatible HP GT51 High Capacity Black Ink Bottle (M0H57AE 100ml),on sale,MY001859 Compatible HP GT51 / GT52 CMYK 4 Colour Ink Bottle Multipack (M0H57AE 100ml/ M0H54AE/ M0H55AE/ M0H56AE)
@@ -836,7 +836,7 @@ CTS,CTS: 90112052,CT-TFC30EC,Comp Toshiba EStudio 2051C Cyan Toner 6AJ00000203 T
 CTS,CTS: 90112053,CT-TFC30EM,Comp Toshiba EStudio 2051C Magenta Toner 6AJ00000206 TFC30EM,5,,,,
 CTS,CTS: 90112054,CT-TFC30EY,Comp Toshiba EStudio 2051C Yellow Toner 6AJ00000207 TFC30EY,4,,,,
 CTS,CTS: 90112309,CT-T2309E,Comp Toshiba EStudio 2303 Black Toner 6AG00007240 T2309E,6,,,,
-CTS,CTS: 90113506,T-FC505E-C,Comp Toshiba EStudio 2505AC Cyan Toner 6AJ00000135 TFC505EC,12,,,,
+CTS,CTS: 90113506,T-FC505E-C,Comp Toshiba EStudio 2505AC Cyan Toner 6AJ00000135 TFC505EC,11,,,,
 CTS,CTS: 90113507,T-FC505E-M,Comp Toshiba EStudio 2505AC Magenta Toner 6AJ00000143 TFC505EM,5,,,,
 CTS,CTS: 90112506,TB-FC505E,Comp Toshiba EStudio 2505AC Waster Toner Collector 6AG00005101 TB-FC505E,12,,,,
 CTS,CTS: 90113508,T-FC505E-Y,Comp Toshiba EStudio 2505AC Yellow Toner 6AJ00000147 TFC505EY,13,,,,
